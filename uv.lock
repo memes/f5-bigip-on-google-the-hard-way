@@ -533,7 +533,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-compute"
-version = "1.58.0"
+version = "1.59.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -542,9 +542,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7f/54/5d2d1bd98db24e62dbc10fed58b799a9b30d8ecc155828e4b71ff0c3e6a0/google_cloud_compute-1.58.0.tar.gz", hash = "sha256:2fe9e1fce90de5d2b5f5ace9e9be7ef334af6f39e50e5ff63a8650577a1268e4", size = 5501231, upload-time = "2026-11-12T14:23:08.974Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/96/1e1bf30033f1a17c417107a7e2d05d105e5617d460906802182904ae09bd/google_cloud_compute-1.59.0.tar.gz", hash = "sha256:c104060d09ed42e43d7e6a89314d433e2d7ac863280324337b7362181e959a75", size = 5501741, upload-time = "2026-12-03T19:49:04.787Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/ce/e604251c8d76e7810300821aaf7f7e05c9d6bbf7c0f3fc1af3bd580e1ee2/google_cloud_compute-1.58.0-py3-none-any.whl", hash = "sha256:e0b4e0c0cce79b1dda0c5f2f633704009307ff1768959755d4f22caa8c18e641", size = 4189175, upload-time = "2026-11-12T14:22:18.836Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/75/16575e34a97ce05d05d4377cce112f0859aa0d792ccbb003f97842131dc1/google_cloud_compute-1.59.0-py3-none-any.whl", hash = "sha256:fd231e51b4ae616bdb665785c5384297e2d714a769bbbfdb88be69210069e5d1", size = 4189104, upload-time = "2026-12-03T19:48:34.701Z" },
 ]
 
 [[package]]
